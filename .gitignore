@@ -1,6 +1,12 @@
 # Exclude raw data folder
 data/raw/
 
+# Exclude processed data folder
+data/processed/
+
+# Exclude models folder
+models/
+
 # Python
 __pycache__/
 *.py[cod]
